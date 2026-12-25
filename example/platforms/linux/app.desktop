@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=url_launcher_example
+Icon=url_launcher_example
+Exec=url_launcher_example
+Terminal=false
+Categories=Utility;

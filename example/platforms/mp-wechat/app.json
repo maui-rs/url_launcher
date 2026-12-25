@@ -1,0 +1,4 @@
+{
+  "pages": ["pages/index/index"],
+  "window": {"navigationBarTitleText": "url_launcher_example"}
+}
