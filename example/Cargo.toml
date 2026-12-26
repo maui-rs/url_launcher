@@ -14,12 +14,12 @@ height = 600
 
 [dependencies]
 anyhow = "1"
-maui = { version = ">=0.9.14", features = ["plugins"] }
-maui_platform = ">=0.9.14"
+maui = { version = ">=0.9.15", features = ["plugins"] }
+maui_platform = ">=0.9.15"
 url_launcher = { path = ".." }
 
 [build-dependencies]
-maui_build = ">=0.9.14"
+maui_build = ">=0.9.15"
 
 [profile.release]
 lto = "thin"

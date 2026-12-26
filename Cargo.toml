@@ -1,6 +1,6 @@
 [package]
 name = "url_launcher"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 rust-version = "1.97"
 description = "Open links with applications and in-app browsers for MAUI"
@@ -21,8 +21,8 @@ default = ["ui"]
 ui = ["dep:maui"]
 
 [dependencies]
-maui = { version = ">=0.9.14", default-features = false, features = ["plugins"], optional = true }
-maui_plugin = { version = ">=0.9.14", features = ["host"] }
+maui = { version = ">=0.9.15", default-features = false, features = ["plugins"], optional = true }
+maui_plugin = { version = ">=0.9.15", features = ["host"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 anyhow = "1"
@@ -40,3 +40,6 @@ js-sys = "0.3"
 futures-lite = "2"
 
 [workspace]
+
+[build-dependencies]
+maui_plugin = { version = ">=0.9.15", features = ["swiftpm"] }
