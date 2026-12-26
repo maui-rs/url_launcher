@@ -2,7 +2,7 @@
 
 [English](https://github.com/maui-rs/url_launcher/blob/main/README.md) · 简体中文
 
-在 [MAUI](https://maui.rs) 中通过系统应用、应用内浏览器或内嵌网页打开链接。
+通过系统应用、应用内浏览器或内嵌网页打开链接。
 
 ## 开始使用
 

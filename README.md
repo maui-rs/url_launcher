@@ -2,7 +2,7 @@
 
 English · [简体中文](https://github.com/maui-rs/url_launcher/blob/main/README-ZH.md)
 
-Open links from [MAUI](https://maui.rs) using a system handler, an in-app browser or an embedded web view.
+Open links using a system handler, an in-app browser or an embedded web view.
 
 ## Getting started
 
